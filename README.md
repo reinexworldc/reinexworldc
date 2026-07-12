@@ -2,7 +2,8 @@ Hi there,
 
 My name is Ivan, and I'm a backend engineer specializing in Python and Node.js.
 
-I'm currently diving deeper into machine learning and artificial intelligence. I'm also passionate about solving algorithms and data structures problems.
+At the moment, I'm expanding my knowledge of machine learning and artificial intelligence, with a strong interest in algorithms, data structures, and problem-solving.
+
 
 <!--
 **reinexworldc/reinexworldc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
