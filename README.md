@@ -1,5 +1,7 @@
 Hi there,
+
 My name is Ivan, and I'm a backend engineer specializing in Python and Node.js.
+
 I'm currently diving deeper into machine learning and artificial intelligence. I'm also passionate about solving algorithms and data structures problems.
 
 <!--
